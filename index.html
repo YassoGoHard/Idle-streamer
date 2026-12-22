@@ -460,5 +460,14 @@ R.render(S,C)})(0);
 ui();
 document.fonts.ready.then(()=>{tier=-1;ui()});
 </script>
+<script>
+// Contatore visite anonimo (Abacus): conta una visita per sessione di gioco.
+try {
+  if (!sessionStorage.getItem('idle-streamer-counted')) {
+    sessionStorage.setItem('idle-streamer-counted', '1');
+    fetch('https://abacus.jasoncameron.dev/hit/yassogohard-idle-streamer-7f3k/visits').catch(function(){});
+  }
+} catch (e) {}
+</script>
 </body>
 </html>
